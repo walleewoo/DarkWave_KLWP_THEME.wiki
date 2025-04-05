@@ -8,3 +8,5 @@ Welcome to the DarkWave_KLWP_THEME wiki!
 
 ***
 More themes, widgets, fonticons and more at my website [here. ](https://themesbywalleewoo.wordpress.com)
+
+![Project 33](https://github.com/user-attachments/assets/d0d72376-6f1b-4dc0-bab5-a9368e9596f0)
