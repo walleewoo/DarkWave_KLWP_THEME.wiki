@@ -14,3 +14,4 @@ More themes, widgets, fonticons and more at my website [here.](https://themesbyw
 Want to donate? Thank you!
 You can donate [here](https://themesbywalleewoo.wordpress.com/donate)
 Or scroll down and choose Donate page of wiki
+Contact me [here](https://github.com/walleewoo/DarkWave_KLWP_THEME/wiki/Contact)
