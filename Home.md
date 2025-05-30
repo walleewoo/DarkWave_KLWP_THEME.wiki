@@ -1,4 +1,4 @@
-Welcome to the DarkWave_KLWP_THEME wiki!
+Welcome to the DarkWave_KLWP-KWGT_THEME wiki!
 
 
 ***
