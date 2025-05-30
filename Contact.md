@@ -1,7 +1,7 @@
 # CONTACT
 
 My email:
-<randolphwclark@gmail.com>
+<themanwaldo2@gmail.com>
 
 My website:
 [link](https://themesbywalleewoo.wordpress.com)
