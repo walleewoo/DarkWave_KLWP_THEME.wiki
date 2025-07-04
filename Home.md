@@ -1,4 +1,4 @@
-Welcome to the DarkWave_KLWP-KWGT_THEME wiki!
+Welcome to the DarkWave_KLWP-KWGT_THEME wiki! Visit my site for more [here](https://themesbywalleewoo.wordpress.com)
 
 
 ***
