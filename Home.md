@@ -1,4 +1,4 @@
-Welcome to the DarkWave_KLWP-KWGT_THEME wiki! Visit my site for more [here](https://themesbywalleewoo.wordpress.com)
+Welcome to the DarkWave_KLWP-KWGT_THEME wiki! Apk and klwp files available. Darkwave Apk added includes several klwp presets, kwgt widgets and over 40 wallpaper images! Visit my site for more [here](https://themesbywalleewoo.wordpress.com)
 
 
 ***
